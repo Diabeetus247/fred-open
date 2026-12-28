@@ -1,0 +1,52 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "fred:fred",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "f0": "textures/fred/guide/guide_f0",
+    "f1": "textures/fred/guide/guide_f1",
+    "f2": "textures/fred/guide/guide_f2",
+    "f3": "textures/fred/guide/guide_f3",
+    "f4": "textures/fred/guide/guide_f4",
+    "f5": "textures/fred/guide/guide_f5",
+    "f6": "textures/fred/guide/guide_f6",
+    "f7": "textures/fred/guide/guide_f7"
+   },
+   "geometry": {
+    "default": "geometry.fred"
+   },
+   "animations": {
+    "idle": "animation.fred.idle"
+   },
+   "scripts": {
+    "initialize": [
+     "v.seed = math.random(0, 6); v.talk = 0; v.hype = 0; v.go = 0; v.orb = v.seed * 60; v.bob = 0; v.blink = 1; v.beat = 0; v.fl = 9; v.spin = 0; v.sq = 0; v.glow = 0;"
+    ],
+    "pre_animation": [
+     "v.dt = math.min(q.delta_time, 0.1);",
+     "v.talk = math.lerp(v.talk, q.property('fred:talk') ? 1.0 : 0.0, math.min(1.0, v.dt * 9.0));",
+     "v.hype = math.lerp(v.hype, q.property('fred:hype') ? 1.0 : 0.0, math.min(1.0, v.dt * 5.0));",
+     "v.go = math.lerp(v.go, math.clamp(q.ground_speed / 5.0, 0, 1), math.min(1.0, v.dt * 6.0));",
+     "v.orb = math.mod(v.orb + v.dt * (40.0 + 260.0 * v.hype + 200.0 * v.go), 360.0);",
+     "v.bob = math.mod(v.bob + v.dt * (95.0 + 150.0 * v.hype), 360.0);",
+     "v.blink = math.mod(q.life_time + v.seed, 4.6) < 0.13 ? 0.12 : 1.0;",
+     "v.beat = math.abs(math.sin(q.life_time * 520.0)) * v.talk;",
+     "v.fl = math.mod(q.life_time + v.seed * 3.0, 7.3);",
+     "v.glow = 0.5 + 0.5 * math.sin(q.life_time * 405.0);",
+     "v.spin = v.fl < 0.6 ? (1.0 - math.cos(v.fl / 0.6 * 180.0)) * 180.0 : 0.0;",
+     "v.sq = v.fl < 0.6 ? math.sin(v.fl / 0.6 * 180.0) : 0.0;"
+    ],
+    "animate": [
+     "idle"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.fred"
+   ]
+  }
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "format_version": 2,
+ "header": {
+  "name": "FRED",
+  "description": "FRED, the floating rock guide: he greets players, talks, and walks them round a tour you record yourself. Made by TOAC Studios (Tales of AtheraCraft).",
+  "uuid": "f4ed0001-6a1c-4b7e-9d2f-5c0a7e11b001",
+  "version": [
+   1,
+   1,
+   0
+  ],
+  "min_engine_version": [
+   1,
+   26,
+   30
+  ]
+ },
+ "modules": [
+  {
+   "type": "data",
+   "uuid": "f4ed0001-6a1c-4b7e-9d2f-5c0a7e11b002",
+   "version": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "type": "script",
+   "language": "javascript",
+   "uuid": "f4ed0001-6a1c-4b7e-9d2f-5c0a7e11b003",
+   "version": [
+    1,
+    1,
+    0
+   ],
+   "entry": "scripts/main.js"
+  }
+ ],
+ "dependencies": [
+  {
+   "uuid": "f4ed0001-6a1c-4b7e-9d2f-5c0a7e11c001",
+   "version": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "module_name": "@minecraft/server",
+   "version": "2.8.0"
+  },
+  {
+   "module_name": "@minecraft/server-ui",
+   "version": "2.1.0"
+  }
+ ]
+}

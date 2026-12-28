@@ -1,0 +1,21 @@
+FRED KIT
+
+FRED is a small floating rock who greets your players, talks to them,
+and walks them round a tour that you record yourself.
+
+1. Give this whole folder (or the zip) to your AI helper, for example Claude or ChatGPT.
+2. Say this to it:
+
+   Read GIVE-THIS-TO-YOUR-AI.md first, all of it. Then help me put FRED on my server. Ask me one question at a time.
+
+3. Answer its questions. Your own packs and settings stay as they are.
+
+No AI helper? The same file has every step in order. You can follow it yourself.
+
+FRED is free. Set up his lines, his tour and his settings the way you like.
+If you add something to him, send it back so everybody gets it (CONTRIBUTING.md).
+How he looks and what he is called stays the same everywhere.
+QUESTIONS.md answers what people ask most: what is free, what you may change, how to share him.
+
+FRED was made by TOAC Studios (Tales of AtheraCraft) for the FBNC, a network of
+Minecraft Bedrock hubs (joinfbnc.com), and is shared as a public service.

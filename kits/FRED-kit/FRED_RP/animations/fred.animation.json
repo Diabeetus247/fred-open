@@ -1,0 +1,120 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.fred.idle": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "position": [
+      0,
+      "22 + math.sin(v.bob)*(1.8 + 0.8*v.hype)",
+      0
+     ]
+    },
+    "head": {
+     "rotation": [
+      "math.cos(q.life_time*38)*2.5 + 13*v.go - v.beat*6",
+      "v.spin",
+      "math.sin(q.life_time*47)*3.5 + math.sin(q.life_time*300)*3*v.hype*(1.0 - v.talk)"
+     ],
+     "position": [
+      0,
+      "v.beat*2.0",
+      0
+     ],
+     "scale": [
+      "1.0 - v.sq*0.07 + v.beat*0.03",
+      "1.0 + v.sq*0.13 - v.beat*0.02",
+      "1.0 - v.sq*0.07 + v.beat*0.03"
+     ]
+    },
+    "orbit": {
+     "rotation": [
+      0,
+      "v.orb",
+      "math.sin(q.life_time*60)*6*v.hype"
+     ],
+     "position": [
+      0,
+      "math.sin(v.bob + 40)*1.4",
+      0
+     ],
+     "scale": [
+      "1.0 + 0.18*v.hype",
+      1,
+      "1.0 + 0.18*v.hype"
+     ]
+    },
+    "shard_a": {
+     "position": [
+      0,
+      "math.sin(q.life_time*110)*1.4",
+      0
+     ],
+     "rotation": [
+      "q.life_time*42",
+      "q.life_time*61",
+      0
+     ]
+    },
+    "shard_b": {
+     "position": [
+      0,
+      "math.sin(q.life_time*96 + 90)*1.6",
+      0
+     ],
+     "rotation": [
+      "q.life_time*-38",
+      "q.life_time*47",
+      0
+     ]
+    },
+    "shard_c": {
+     "position": [
+      0,
+      "math.sin(q.life_time*124 + 180)*1.2",
+      0
+     ],
+     "rotation": [
+      "q.life_time*45",
+      0,
+      "q.life_time*-40"
+     ]
+    },
+    "shard_d": {
+     "position": [
+      0,
+      "math.sin(q.life_time*140 + 270)*1.0",
+      0
+     ],
+     "rotation": [
+      0,
+      "q.life_time*70",
+      "q.life_time*44"
+     ]
+    },
+    "eye_l": {
+     "scale": [
+      "1.0 + 0.14*v.talk + v.glow*0.05",
+      "v.blink*(1.0 + 0.14*v.talk + v.glow*0.05)",
+      1
+     ]
+    },
+    "eye_r": {
+     "scale": [
+      "1.0 + 0.14*v.talk + v.glow*0.05",
+      "v.blink*(1.0 + 0.14*v.talk + v.glow*0.05)",
+      1
+     ]
+    },
+    "mouth": {
+     "scale": [
+      "1.0 + v.beat*0.3 + v.glow*0.06",
+      "1.0 + v.beat*1.6 + v.glow*0.1",
+      1
+     ]
+    }
+   }
+  }
+ }
+}
