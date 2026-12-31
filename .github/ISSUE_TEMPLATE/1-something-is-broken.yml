@@ -1,0 +1,81 @@
+name: Something is broken
+description: FRED does something strange, or doesn't show up at all
+title: "Broken: "
+labels:
+- bug
+body:
+- type: markdown
+  attributes:
+    value: |-
+      **Sorry about that. Tell us what happened and we'll look into it.**
+
+      Only the first box is needed. Skip anything you don't know. Everybody can read this page, so leave out passwords, server addresses and real names.
+
+      **Can it crash a server, or let people do things they shouldn't?** Please don't write it here. Send it to smptoac@gmail.com, so nobody can copy it before it is fixed.
+- type: textarea
+  id: what
+  attributes:
+    label: What went wrong?
+    description: Tell it the way you would tell a friend.
+    placeholder: FRED stops halfway through the tour and just floats there.
+  validations:
+    required: true
+- type: textarea
+  id: before
+  attributes:
+    label: What did you do just before that?
+    description: If you can make it happen again, tell us how.
+    placeholder: I recorded a tour with six stops and then moved his home.
+  validations:
+    required: false
+- type: dropdown
+  id: where
+  attributes:
+    label: Where does he live?
+    description: Pick one.
+    multiple: false
+    options:
+    - On a dedicated server
+    - On a rented server
+    - On a Realm
+    - In my own world
+    - Not sure
+  validations:
+    required: false
+- type: dropdown
+  id: packs
+  attributes:
+    label: Do you run other packs next to him?
+    description: Pick one.
+    multiple: false
+    options:
+    - No, only FRED
+    - Yes, a few
+    - Yes, a lot
+    - Not sure
+  validations:
+    required: false
+- type: input
+  id: minecraft
+  attributes:
+    label: Which Minecraft version do you have?
+    description: It is written small on Minecraft's start screen. Leave it empty if you can't find it.
+    placeholder: "1.26.71"
+  validations:
+    required: false
+- type: input
+  id: pack
+  attributes:
+    label: Which version of FRED do you have?
+    description: Type /fred in the game and it shows you. Leave it empty if you can't.
+    placeholder: "1.1.0"
+  validations:
+    required: false
+- type: textarea
+  id: picture
+  attributes:
+    label: Do you have a picture or a video?
+    description: Drag it into this box. It helps a lot, but you don't have to.
+    placeholder: Drop it here
+  validations:
+    required: false

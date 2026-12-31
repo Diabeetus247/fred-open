@@ -4,8 +4,13 @@ FRED is a small floating guide made of cracked rock, for Minecraft Bedrock lobbi
 
 **Kit 1.1.0 · Minecraft Bedrock 1.26.30 or newer · no experiments needed**
 
-## Get him
-1. Download the zip in [`releases`](releases).
+![FRED](pictures/fred.png)
+
+## Download
+
+**[Download FRED](https://github.com/Diabeetus247/fred-open/releases/latest/download/FRED-kit.zip)** (free, 284 KB) · [All versions](https://github.com/Diabeetus247/fred-open/releases)
+
+1. Unzip the file.
 2. Read `READ-ME-FIRST.txt` in it. It is short.
 3. Give the folder to your AI helper, or follow the steps in `GIVE-THIS-TO-YOUR-AI.md` yourself.
 
