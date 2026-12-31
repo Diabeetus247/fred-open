@@ -1,0 +1,34 @@
+name: I have a question
+description: You are stuck, or you want to know something
+title: "Question: "
+labels:
+- question
+body:
+- type: markdown
+  attributes:
+    value: |-
+      **Just ask. There are no silly questions.**
+
+      The [questions people ask](https://github.com/Diabeetus247/fred-open/blob/release/QUESTIONS.md) page may already have your answer. Everybody can read this page, so leave out passwords, server addresses and real names.
+- type: textarea
+  id: question
+  attributes:
+    label: What do you want to know?
+    description: If something doesn't work, tell us how far you got.
+    placeholder: I put both packs on my server, but /fred says I'm not allowed to use it.
+  validations:
+    required: true
+- type: dropdown
+  id: where
+  attributes:
+    label: Where do you want to use him?
+    description: Pick one. Skip it if you're not sure.
+    multiple: false
+    options:
+    - On a dedicated server
+    - On a rented server
+    - On a Realm
+    - In my own world
+    - Not sure
+  validations:
+    required: false
